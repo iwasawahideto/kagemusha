@@ -53,7 +53,7 @@
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
     "glob": "^15.0.3",
-    "inquirer": "^14.3.0",
+    "inquirer": "^15.0.0",
     "pixelmatch": "^8.0.0",
     "playwright-core": "^1.50.0",
     "pngjs": "^7.0.0",
